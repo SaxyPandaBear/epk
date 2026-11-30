@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BASE_PATH } from "../basePath";
 import PhotoCarousel, { type Photo } from "./PhotoCarousel";
 import styles from "./page.module.css";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "EPK | Andrew Huynh",
@@ -163,7 +164,7 @@ export default function EpkPage() {
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Shows and Booking</h2>
         <p className={styles.bio}>
-          For bookings, reach out at{" "}
+          For bookings, the best way to reach out is to email me at at{" "}
           <a href={`mailto:${BOOKING_EMAIL}`} className={styles.bookingLink}>
             {BOOKING_EMAIL}
           </a>
@@ -196,6 +197,9 @@ export default function EpkPage() {
           data-css-version="3"
         ></div>
         <script async src="https://widget.seated.com/app.js"></script>
+        <a href="https://www.gigsalad.com/andrew_huynh_henrico" target="_blank">
+          <Image src="https://www.gigsalad.com/images/svg/standalone/promokit-links/book-securely/book-securely--dark.2.svg" alt="Hire me on GigSalad" width={300} height={100}/>
+        </a>
       </section>
 
       <section className={styles.section}>
